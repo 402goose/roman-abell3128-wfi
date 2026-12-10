@@ -1,0 +1,65 @@
+{
+  "dataset": "s3://stpubdata/roman/public/1061/",
+  "target": "Abell 3128 merging galaxy cluster core + ACT-CL J0330-5227 line-of-sight",
+  "skycells_processed": [
+    "054m53x60y38",
+    "054m53x60y39",
+    "054m53x61y38",
+    "054m53x61y39",
+    "054m53x61y37",
+    "054m53x60y37",
+    "054m53x59y39",
+    "054m53x60y40",
+    "054m53x61y40",
+    "054m53x60y62",
+    "054m53x59y38",
+    "054m53x62y39"
+  ],
+  "bands_processed": [
+    "F062",
+    "F106",
+    "F146",
+    "F158",
+    "F213"
+  ],
+  "total_l4_catalog_files": 60,
+  "total_l4_sources_scanned": 198385,
+  "candidates_vetted_track_a": 2,
+  "candidates_vetted_track_b": 4,
+  "total_candidates_reported": 6,
+  "rejections_by_artifact_class": {
+    "f062_catalog_detected": 31555,
+    "low_snr_or_single_band": 8117,
+    "flagged_or_edge": 106,
+    "too_bright_foreground_or_gap": 88,
+    "l3_pixel_f062_detected": 28,
+    "bright_star_zone": 16,
+    "visual_spiral_disk_or_spike": 4,
+    "ls_dr10_optical_detected": 3,
+    "point_source_brown_dwarf": 3,
+    "single_exposure_cosmic_ray_l2_fail": 3,
+    "chip_seam_or_zero_weight": 0,
+    "archival_known_star_or_fg": 0
+  },
+  "archival_crossmatch_services": {
+    "gaia_dr3_esa_tap": "live_queried (360 bright G<16 stars mapped; 0 counterparts within 2.0 arcsec for all 6 candidates)",
+    "ned_ipac": "live_queried (0 counterparts within 2.0 arcsec for all 6 candidates)",
+    "skymapper_dr4_tap": "live_queried (0 optical g/r/i/z counterparts within 2.0 arcsec for all 6 candidates)",
+    "legacy_survey_dr10_cutouts": "live_queried_forced_photometry (ZDROP-01, ZDROP-03, ZDROP-04 clean at max_snr < 2.2; 3 optical-detected Track B candidates rejected; NERSC cert maintenance interrupted ZDROP-02 cutout, cross-verified via SkyMapper DR4 + Gaia DR3 + Roman F062=-1.13 sigma)",
+    "simbad_cds": "endpoint_unavailable_2026-12-10 (HTTP 404/timeout on simbad.cds.unistra.fr & simbad.harvard.edu; compensated via NED + Gaia DR3 + SkyMapper DR4)"
+  },
+  "pipeline_parameters": {
+    "l3_pixel_scale_arcsec": 0.055,
+    "l2_pixel_scale_arcsec": 0.11,
+    "forced_aperture_radius_arcsec_track_b": 0.2,
+    "forced_aperture_radius_arcsec_track_a": 0.25,
+    "f062_nondetection_snr_max": 2.0,
+    "long_band_detection_snr_min": 7.0,
+    "min_l2_confirmed_exposures": 2,
+    "min_seam_dist_arcsec": 1.2,
+    "min_gaia_g16_star_arcsec_track_b": 18.0,
+    "min_gaia_g16_star_arcsec_track_a": 20.0,
+    "ls_dr10_optical_veto_max_snr": 2.2
+  },
+  "runtime_seconds": 3872.5
+}
