@@ -52,8 +52,9 @@ To prove our vetting pipeline actively catches real artifacts rather than passin
 
 ---
 
-## 5. Reproduction
-Install dependencies (`pip install -r requirements.txt`) and reproduce any individual candidate directly from public AWS S3 (`s3://stpubdata/roman/public/1061/`), for example:
+## 5. Reproduction & Public Archive
+- **Public Reproducibility Mirror (with inline montage plots):** https://github.com/402goose/roman-abell3128-wfi
+- **CLI Reproduction:** Install dependencies (`pip install -r requirements.txt`) and reproduce any individual candidate directly from public AWS S3 (`s3://stpubdata/roman/public/1061/`), for example:
 ```bash
 python3 pipeline.py --candidate ROMAN-A3128-ZDROP-02 --skycell 054m53x61y38 --ra 52.580863 --dec -52.547921
 ```
